@@ -44,3 +44,5 @@ build/
 # Encryption key - NEVER commit
 instance/
 *.key
+
+reports/
